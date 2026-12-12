@@ -1,0 +1,45 @@
+{
+  "comment": "Welcome Path starter templates, copied from lib/templates.ts. Text in [brackets] is a placeholder the owner must replace before members see it. Trading/guide pages: https://whop-member-onboarding.listingrail.com/templates/trading",
+  "templates": [
+    {
+      "id": "trading",
+      "name": "Trading community",
+      "blurb": "Rules, your risk disclaimer, where signals post, where to ask.",
+      "steps": [
+        { "id": "rules", "label": "Read the group rules" },
+        { "id": "risk", "label": "Read the risk disclaimer [add your link]" },
+        { "id": "signals", "label": "Turn on alerts in the channel where signals post" },
+        { "id": "questions", "label": "Ask your first question in the Q&A channel" },
+        { "id": "intro", "label": "Say hi and share the markets you trade" }
+      ]
+    },
+    {
+      "id": "course",
+      "name": "Course or education",
+      "blurb": "Start-here lesson, a study habit, first lesson done.",
+      "steps": [
+        { "id": "start", "label": "Watch the start-here lesson" },
+        { "id": "schedule", "label": "Pick a weekly time to study" },
+        { "id": "lesson1", "label": "Finish lesson 1" },
+        { "id": "goal", "label": "Post your goal in the community chat" }
+      ]
+    },
+    {
+      "id": "group",
+      "name": "Paid group",
+      "blurb": "Rules, a hello, announcements on, resources saved.",
+      "steps": [
+        { "id": "rules", "label": "Read the house rules" },
+        { "id": "intro", "label": "Introduce yourself in the chat" },
+        { "id": "notify", "label": "Turn on notifications for announcements" },
+        { "id": "resources", "label": "Save the resources page" }
+      ]
+    }
+  ],
+  "intake_questions": [
+    { "id": "goal", "label": "What do you want to get out of this?" },
+    { "id": "level", "label": "Where are you starting from?", "options": ["Just starting", "Some experience", "Experienced"] },
+    { "id": "source", "label": "How did you find us?", "options": ["Social media", "A friend", "Search", "Somewhere else"] }
+  ],
+  "limits": { "max_steps": 6, "max_step_label_chars": 60, "stall_days": 3, "free_members_per_month": 50, "pro_price_usd_monthly": 9 }
+}

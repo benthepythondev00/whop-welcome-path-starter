@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whop-member-onboarding.listingrail.com/schema/checklist.schema.json",
+  "title": "Welcome Path Whop onboarding checklist",
+  "description": "The validation rules Welcome Path applies in production (lib/progress.ts cleanSteps): 1-6 steps, labels up to 60 chars, lowercase ids up to 24 chars, optional http/https URLs, no unedited [bracketed] placeholders, no duplicate ids or labels.",
+  "type": "object",
+  "required": ["steps"],
+  "properties": {
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["id", "label"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "maxLength": 24, "pattern": "^[a-z0-9_-]+$" },
+          "label": { "type": "string", "minLength": 1, "maxLength": 60, "not": { "pattern": "\\[[^\\]]+\\]" } },
+          "url": { "type": "string", "pattern": "^https?://" }
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}

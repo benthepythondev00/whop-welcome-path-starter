@@ -1,0 +1,11 @@
+{
+  "comment": "Verified snapshot from the public Whop app API (no key), checked 2026-12-03. Source of truth on the site: https://whop-member-onboarding.listingrail.com/compare",
+  "checked_at": "2026-12-03",
+  "apps": [
+    { "name": "Welcome Path", "url": "https://whop.com/apps/app_t5oevwOUWreeNC/", "monthly_active_users": null, "rating": "New", "setup": "Welcome form and checklist, ready in 2 minutes", "intake": "3 questions inside Whop", "owner_tracking": "Owner table, 3-day stalled filter, CSV, 1-click nudge", "public_pricing": "Free (50/mo) / Pro $9/mo" },
+    { "name": "Onboarding", "url": "https://whop.com/apps/app_flJnFzocgQ2cZY/", "monthly_active_users": 8083, "rating": "3.67 (6 reviews)", "setup": "Step-by-step guide builder", "intake": "Guide blocks only", "owner_tracking": "No stalled-member table or CSV export", "public_pricing": "Not listed publicly" },
+    { "name": "Community Onboarding", "url": "https://whop.com/apps/app_fqYWzj3RZXe1O0/", "monthly_active_users": 1460, "rating": "5.0 (3 reviews)", "setup": "Drag-and-drop flow builder", "intake": "Custom flow steps", "owner_tracking": "No stalled-member nudge queue", "public_pricing": "Not listed publicly" },
+    { "name": "Welcome & Onboarding", "url": "https://whop.com/apps/app_a9wAATNSIppNWg/", "monthly_active_users": 1089, "rating": "No reviews yet", "setup": "Customizable welcome screens and templates", "intake": "Welcome screen blocks", "owner_tracking": "No member completion table", "public_pricing": "Not listed publicly" },
+    { "name": "WelcomeKit", "url": "https://whop.com/apps/app_V3EsjujTsLBOlW/", "monthly_active_users": 16, "rating": "5.0 (1 review)", "setup": "Visual block builder", "intake": "Welcome journey blocks", "owner_tracking": "No owner stalled-member table", "public_pricing": "Not listed publicly" }
+  ]
+}
