@@ -46,6 +46,11 @@ Claude / Cursor / ChatGPT style config:
 }
 ```
 
+## Registry manifests
+
+- `server.json`: Official MCP Registry manifest for `io.github.benthepythondev00/welcome-path` (Streamable HTTP, no auth, free, 5 tools).
+- `glama.json`: Glama maintainer manifest; listing at [Welcome Path for Whop MCP](https://glama.ai/mcp/connectors/io.github.benthepythondev00/welcome-path).
+
 ## Checklist rules (what the schema enforces)
 
 - 1 to 6 steps; labels trimmed to 60 characters, never empty.
